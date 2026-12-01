@@ -3,7 +3,7 @@
 // Fill in 'pass' on the server. Leave it '' to disable DB saving (emails still work).
 return [
     'host' => '72.61.229.172',          // phpMyAdmin server is bv-b29.yuvanetworks.in; DB host is normally localhost
-    'name' => 'psdadmin_dm',
-    'user' => 'psdadmin_dm',
-    'pass' => 'ChyzhAlS5e',                   // <-- PUT DATABASE PASSWORD HERE
+    'name' => 'dm.psdigitise',
+    'user' => 'dm_user',
+    'pass' => 'Strongpassword@2026',                   // <-- PUT DATABASE PASSWORD HERE
 ];
