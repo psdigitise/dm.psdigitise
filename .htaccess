@@ -1,0 +1,177 @@
+Options +FollowSymLinks -MultiViews -Indexes
+RewriteEngine On
+
+# ============================================================
+# HTTPS ENFORCEMENT (Production only, skip for local development)
+# TEMP: dm.psdigitise.com is exempt for http testing.
+#       REMOVE the dm line before go-live.
+# ============================================================
+RewriteCond %{HTTP_HOST} !^dm\.psdigitise\.com$ [NC]
+RewriteCond %{HTTP_HOST} !^localhost [NC]
+RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
+RewriteCond %{HTTP_HOST} !^192\.168\. [NC]
+RewriteCond %{HTTP_HOST} !^10\. [NC]
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} ^(.+)/$
+RewriteRule ^ %1 [R=301,L]
+
+
+# ============================================================
+# LEGACY ALIAS REDIRECTS
+# ============================================================
+Redirect 301 /seo-digital-marketing /seo
+Redirect 301 /campaign-digitalmarketing /services
+
+# ============================================================
+# MARKETING-ONLY RESTRUCTURE REDIRECTS (2026)
+# ============================================================
+# Software services now live on the parent site.
+RedirectMatch 301 ^/ai-chatbots(?:\.php)?/?$ https://psdigitise.com/software#ai-chatbots
+RedirectMatch 301 ^/business-automation(?:\.php)?/?$ https://psdigitise.com/software#automation
+RedirectMatch 301 ^/mobile-apps(?:\.php)?/?$ https://psdigitise.com/software#mobile-apps
+RedirectMatch 301 ^/web-applications(?:\.php)?/?$ https://psdigitise.com/software#web-applications
+
+# Merged / renamed marketing pages.
+RedirectMatch 301 ^/campaign-growth(?:\.php)?/?$ /services
+RedirectMatch 301 ^/ui-ux-branding(?:\.php)?/?$ /brand-identity
+RedirectMatch 301 ^/pricing(?:\.php)?/?$ /contact
+
+# ============================================================
+# DYNAMIC XML SITEMAP
+# ============================================================
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# ============================================================
+# CANONICAL URL HYGIENE - .php -> extensionless (301)
+# ============================================================
+RewriteCond %{THE_REQUEST} \s/+(.+?/)?index\.php[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L,NE,QSA]
+
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteCond %1 !(^|/)(process_lead|seo_check|404|500|sitemap|config|index)$ [NC]
+RewriteRule ^ /%1 [R=301,L,NE,QSA]
+
+# ============================================================
+# CLEAN EXTENSIONLESS PHP URLS (Works in subfolder & root)
+# ============================================================
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# ============================================================
+# SECURITY & COMPLIANCE
+# ============================================================
+# Block internal docs and knowledge base from public access
+RedirectMatch 403 ^/knowledge[\s\S]base/
+RedirectMatch 403 ^/PS[\s\S]Digitise[\s\S]Digital[\s\S]Website[\s\S]Structure[\s\S]and[\s\S]Copy[\s\S]Plan\.md$
+
+# Never expose the mail library or allow GET requests to the lead endpoint.
+RewriteRule ^PHPMailer-master/ - [F,L]
+RewriteCond %{REQUEST_METHOD} !POST
+RewriteRule ^process_lead\.php$ - [F,L]
+
+# Diagnostic helper must never be public
+RewriteRule ^mailtest\.php$ - [F,L]
+
+# Deny access to config, env files, sql, archives, and backups
+<FilesMatch "(config\.php|security\.php|^\.env|\.(sql|zip|rar|tar|gz|bak|env|ini|log))$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Deny access to hidden dotfiles (like .git, .env.php)
+<IfModule mod_authz_core.c>
+    <Files ".*">
+        Require all denied
+    </Files>
+    <Files ".htaccess">
+        Require all denied
+    </Files>
+    <Files "robots.txt">
+        Require all granted
+    </Files>
+    <Files "sitemap.xml">
+        Require all granted
+    </Files>
+    <Files "llms.txt">
+        Require all granted
+    </Files>
+</IfModule>
+
+# Production error handling: never display errors, always log them
+<IfModule mod_php.c>
+    php_flag display_errors off
+    php_flag log_errors on
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag display_errors off
+    php_flag log_errors on
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag display_errors off
+    php_flag log_errors on
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    # TEMP: HSTS is not sent for dm.psdigitise.com (http testing). Remove the expr condition before go-live.
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" "expr=%{HTTP_HOST} != 'dm.psdigitise.com'"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://www.googleapis.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.facebook.com https://www.googletagmanager.com https://www.clarity.ms https://c.clarity.ms https://psdigitise.com; connect-src 'self' https://www.google.com https://www.google-analytics.com https://analytics.google.com https://www.facebook.com https://www.clarity.ms https://c.clarity.ms https://n.clarity.ms https://www.googleapis.com https://api.allorigins.win https://corsproxy.io https://api.codetabs.com; frame-src https://www.googletagmanager.com https://www.google.com; object-src 'none'; base-uri 'self';"
+</IfModule>
+
+# ============================================================
+# CUSTOM ERROR PAGES
+# ============================================================
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php
+
+# ============================================================
+# GZIP COMPRESSION
+# ============================================================
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# ============================================================
+# BROWSER CACHING
+# ============================================================
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css                  "access plus 1 year"
+  ExpiresByType application/javascript    "access plus 1 year"
+  ExpiresByType image/webp                "access plus 1 year"
+  ExpiresByType image/png                 "access plus 1 year"
+  ExpiresByType image/jpeg                "access plus 1 year"
+  ExpiresByType image/svg+xml             "access plus 1 year"
+  ExpiresByType image/x-icon              "access plus 1 year"
+  ExpiresByType font/woff2                "access plus 1 year"
+  ExpiresByType text/html                 "access plus 0 seconds"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|webp|png|jpe?g|svg|ico|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.php$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# Private files
+<FilesMatch "(^\.env\.php$|mail_error\.log$)">
+  Require all denied
+</FilesMatch>

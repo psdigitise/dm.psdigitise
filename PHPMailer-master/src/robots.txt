@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /process_lead.php
+Disallow: /config.php
+Disallow: /PHPMailer-master/
+Disallow: /.env.php
+
+Sitemap: https://dm.psdigitise.com/sitemap.xml
+    

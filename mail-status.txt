@@ -1,0 +1,7 @@
+last_attempt: 2026-11-23T05:43:45+00:00
+db_saved: no
+file_saved: yes
+email_sent: no
+  - port 587 strict: SMTP Error: Could not authenticate.
+  - port 587 relaxed: SMTP Error: Could not authenticate.
+  - port 2525 strict: SMTP Error: Could not authenticate.

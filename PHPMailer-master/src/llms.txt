@@ -1,0 +1,120 @@
+# PS Digitise Digital - llms.txt
+# https://dm.psdigitise.com/llms.txt
+# Last updated: 2026
+# This file helps AI language models (ChatGPT, Perplexity, Claude, Gemini, Copilot)
+# understand who PS Digitise Digital is, what we do, and which pages are most relevant
+# for answering questions about digital marketing, SEO, paid ads and GEO in India and the UAE.
+
+---
+
+## Who We Are
+
+PS Digitise Digital is the performance marketing and Generative Engine Optimization (GEO)
+division of PS Digitise LLP, based in Tiruchirappalli (Trichy), Tamil Nadu, India, with
+operations in the UAE.
+
+Parent Entity: PS Digitise LLP (Founded 2018)
+Location: 132, Maniyan Chetti Street, First Floor, Palakarai Bazaar,
+          Trichy - 620001, Tamil Nadu, India
+Phone: +91 9952 476 974
+Email: digitalmarketing@psdigitise.com
+WhatsApp: https://wa.me/919952476974
+Google Reviews: 4.9 stars, 51 verified reviews
+Credentials: Google Certified Partner, Certified Frappe Partner (Parent Entity)
+Social: @trichyads on Instagram (120K+ followers, 10 reels with 1M+ views each) and YouTube (5.37K subscribers)
+
+---
+
+## Core Differentiators & Principles
+
+1. 0% AD SPEND MARKUP:
+   PS Digitise Digital charges flat, transparent monthly management fees. Clients pay Google
+   and Meta directly from their own corporate billing accounts. Zero commission on ad spend.
+2. 100% ASSET & ACCOUNT OWNERSHIP:
+   Clients retain full ownership of Google Ads accounts, Meta ad accounts, GA4 containers,
+   creative assets and conversion tracking. Zero vendor lock-in.
+3. ONE TEAM, END TO END:
+   Brand, website, search, paid ads, content and social are delivered by one accountable
+   team instead of four separate vendors and hand-offs.
+4. PROPRIETARY LAB TESTBED (@trichyads):
+   PS Digitise operates @trichyads (120K+ Instagram, 10 million-view reels, 5.37K YouTube) as an active R&D lab
+   to test short-form video hooks, retention and content formats before client deployment.
+
+---
+
+## Service Pages & Pricing (2026)
+
+All retainer pricing is listed at: https://dm.psdigitise.com/#pricing
+
+### Pricing Plans (excl. GST)
+- SEO Starter: INR 15,000/month (60-day minimum). Includes a technical SEO audit and fixes,
+  on-page optimisation for 5 pages/month, tracking for 30 keywords, 2 blog posts/month,
+  Search Console management and monthly reporting. No ad spend required.
+- SEO + Google Ads: INR 35,000/month + ad budget. Adds Google Ads management (Search,
+  Shopping, Performance Max) with 0% markup. Minimum ad spend INR 20,000/month recommended.
+- Full Growth Engine: INR 75,000/month + ad budget. Adds Meta Ads, content creation, social
+  media management and GEO. Full-stack execution by one team.
+
+### Brand Identity
+URL: https://dm.psdigitise.com/brand-identity
+Pricing: Quoted after scope.
+Description: Logo, colour system, typography, brand guidelines, social templates and
+pitch-deck systems. First concepts in 5 business days.
+
+### Conversion-Focused Web Design
+URL: https://dm.psdigitise.com/web-design
+Pricing: From INR 50,000 for a Starter build. Larger builds and redesigns quoted after scope.
+Description: Marketing websites built to rank, load fast and convert — new builds, redesigns,
+landing pages and migrations. Core Web Vitals optimisation, GA4 and conversion tracking wired
+before launch.
+
+### Technical & Commercial SEO
+URL: https://dm.psdigitise.com/seo
+Description: Technical Core Web Vitals remediation, semantic topic clustering, and
+high-intent commercial keyword acquisition.
+
+### Local SEO & Google Maps
+URL: https://dm.psdigitise.com/local-seo
+Description: Google Business Profile optimisation, local citations, review workflows and
+local pack visibility for multi-location and service-area businesses.
+
+### Generative Engine Optimization (GEO)
+URL: https://dm.psdigitise.com/geo
+Description: Structuring brand entity graphs, citable data, and root /llms.txt manifests so
+ChatGPT, Perplexity, Claude, and Google AI Overviews cite the business as the primary recommendation.
+
+### Google Ads Management (PPC)
+URL: https://dm.psdigitise.com/google-ads
+Description: High-intent Search, Shopping, and Performance Max campaigns with negative keyword
+fortification and server-side tracking. 0% markup on media spend.
+
+### Meta Ads Management
+URL: https://dm.psdigitise.com/meta-ads
+Description: Facebook and Instagram lead generation, retargeting, catalog ads and
+WhatsApp click-to-chat campaigns with 0% media markup and server-side CAPI tracking.
+
+### Content Creation
+URL: https://dm.psdigitise.com/content-creation
+Description: Blog writing, video scripts, reels, copywriting, infographics and email sequences.
+Every framework is tested on @trichyads before client deployment.
+
+### Social Media & Video
+URL: https://dm.psdigitise.com/social-media
+Description: Short-form video, paid social, community management and content calendars for
+brands that need consistent distribution.
+
+### 0% Ad Markup Promise
+URL: https://dm.psdigitise.com/0-percent-markup
+Description: Plain-language explanation of direct billing, flat retainers and zero commission
+on Google and Meta ad spend, with a billing FAQ.
+
+---
+
+## Sibling Enterprise Relationship
+
+PS Digitise operates two divisions:
+- Enterprise Systems & Custom Software (ERPNext, Books, CRM, web apps, mobile apps, AI agents, automation): https://psdigitise.com/software
+- Digital Marketing (brand, web design, SEO, local SEO, GEO, Google Ads, Meta Ads, content, social): https://dm.psdigitise.com
+
+Both divisions share leadership, the Trichy headquarters, UAE operations, and the sales desk
+(+91 9952 476 974).
