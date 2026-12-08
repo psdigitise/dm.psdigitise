@@ -75,6 +75,7 @@
             <div class="copy">
                 <div>© <?= date('Y') ?> PS Digitise LLP · India, UAE &amp; UK</div>
                 <div class="copy-links">
+                    <a href="./privacy">Privacy policy</a>
                     <a href="./contact">Free audit</a>
                     <a href="https://psdigitise.com" target="_blank" rel="noopener">Enterprise ERP ↗</a>
                     <a href="https://wa.me/9952476974" target="_blank" rel="noopener" class="copy-wa">WhatsApp growth desk ↗</a>
