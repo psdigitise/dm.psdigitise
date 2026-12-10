@@ -1,7 +1,7 @@
 <?php
 $page_title    = "Privacy Policy | PS Digitise Digital";
 $page_meta     = "How PS Digitise collects, uses and protects your personal information when you visit our website or contact us.";
-$canonical_url = "https://dm.psdigitise.com/privacy-policy";
+$canonical_url = "https://dm.psdigitise.com/privacy";
 $body_class    = "privacy-page";
 
 include 'header.php';
@@ -168,6 +168,16 @@ html:has(body.privacy-page), body.privacy-page{ overflow-x:clip !important; over
     </aside>
 
     <div class="pp-wrap">
+
+      <div class="pp-note" style="margin:0 0 20px;">
+        <span class="pp-note-i">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="8" cy="8" r="6.5" />
+            <path d="M8 7.2V11M8 5v.01" />
+          </svg>
+        </span>
+        <p><strong>The short version:</strong> we collect what you type into our forms and what our analytics tools record, we use it to reply to you and improve the site, we never sell it, and you can ask us to correct or delete it by emailing <a href="mailto:digitalmarketing@psdigitise.com">digitalmarketing@psdigitise.com</a>. The full policy below is the legal version.</p>
+      </div>
 
       <div class="pp-lead">
         At PS Digitise, our commitment is to safeguard and uphold the privacy of our clients and visitors. This statement offers a comprehensive insight into the utilization and processing of your personal data by PS Digitise. By visiting and using this website, you acknowledge acceptance of our policy, terms &amp; conditions, and practices outlined in this Privacy Policy page. Our Privacy Policy delineates how we use the personal information gathered during your website visit. We regularly update this policy page and encourage you to check it periodically for any revisions.

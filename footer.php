@@ -105,6 +105,52 @@
         </a>
     </div>
 
+    <!-- Lead & contact tracking: fires only after the server confirms a lead -->
+    <script>
+    (function () {
+        window.psdTrackLead = function (form, formId) {
+            try {
+                var d = form ? new FormData(form) : new FormData();
+                var budget = String(d.get('budget') || '').trim();
+                var service = String(d.get('service') || d.get('goal') || '').trim();
+                var lower = budget.match(/[\d,]+/);
+                var value = lower ? parseInt(lower[0].replace(/,/g, ''), 10) : 0;
+                if (!/month|monthly/i.test(budget) && !value) value = 0;
+                var tier = value >= 75000 ? 'high' : (value >= 35000 ? 'mid' : (value > 0 ? 'entry' : 'unknown'));
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'generate_lead',
+                    form_id: formId || (form && form.id) || 'unknown',
+                    form_type: String(d.get('form_type') || ''),
+                    service: service,
+                    budget: budget,
+                    lead_tier: tier,
+                    value: value,
+                    currency: 'INR',
+                    page_path: window.location.pathname,
+                    goal_param: new URLSearchParams(window.location.search).get('goal') || ''
+                });
+            } catch (e) {}
+        };
+
+        document.addEventListener('click', function (e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+            if (!a) return;
+            var href = a.getAttribute('href') || '';
+            var ev = /wa\.me|api\.whatsapp\.com/i.test(href) ? 'whatsapp_click'
+                   : (/^tel:/i.test(href) ? 'phone_click' : '');
+            if (!ev) return;
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: ev,
+                link_url: href,
+                page_path: window.location.pathname,
+                link_text: (a.textContent || '').trim().slice(0, 60)
+            });
+        }, true);
+    })();
+    </script>
+
     <!-- Master Theme Engine & Interactive Animations -->
     <script src="./assets/js/theme.js?v=<?= filemtime(__DIR__ . '/assets/js/theme.js') ?>"></script>
 
@@ -225,6 +271,7 @@
                 .then(function (r) { return r.json().catch(function () { return {}; }); })
                 .then(function (data) {
                     if (data && data.success) {
+                        if (window.psdTrackLead) window.psdTrackLead(form, 'auditForm');
                         var d = new FormData(form);
                         var wa = 'Hi PS Digitise, I just sent an enquiry from your website.\nName: ' + d.get('name') +
                                  '\nPhone: ' + d.get('phone') + '\nWebsite: ' + d.get('website_url') +

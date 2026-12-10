@@ -13,7 +13,7 @@ include 'header.php';
       <h1 class="h2">One team. Every piece. <em class="serif grad">One accountable partner.</em></h1>
       <p class="sub">Most businesses buy marketing in pieces and lose money in the hand-offs. We connect the work — from how you look to how you are found, acquired and retained.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=growth">Get my free growth audit
+        <a class="cta rim noglow live" href="./contact" data-goal="growth">Get my free growth audit
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./#pricing">View pricing <span aria-hidden="true">→</span></a>
@@ -33,7 +33,7 @@ include 'header.php';
   <div class="wrap">
     <div class="head" data-r>
       <p class="eyebrow">What we connect</p>
-      <h2 class="h2">The work behind the <em class="serif grad">result.</em></h2>
+      <h2 class="h2">Six services, one <em class="serif grad">growth engine.</em></h2>
       <p class="sub">Brand, website, search, ads, content and retention — each with a clear job and a way to measure whether it is working.</p>
     </div>
 
@@ -149,7 +149,7 @@ include 'header.php';
       <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); font-weight:800; color:var(--text); margin-bottom:16px;">Find the gap that matters most.</h2>
       <p style="color:var(--muted); font-size:1.1rem; max-width:680px; margin:0 auto 28px; line-height:1.7;">The free growth audit shows you where the work is leaking and which fix should come first. No obligation.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=growth" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Growth Audit →</a>
+        <a href="./contact" data-goal="growth" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Growth Audit →</a>
         <a href="./#pricing" class="btn" style="border-radius:99px; padding:16px 28px;">View Pricing</a>
       </div>
     </div>

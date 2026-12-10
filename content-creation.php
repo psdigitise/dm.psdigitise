@@ -21,7 +21,7 @@ include 'header.php';
       <h1 class="h2">Reels, posts and blogs that <em class="serif grad">actually work.</em></h1>
       <p class="sub">From on-camera reels and festival posts to SEO blogs and product shoots — produced in-house, tested on @trichyads, delivered ready to publish.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=content">Get my free content audit
+        <a class="cta rim noglow live" href="./contact" data-goal="content">Get my free content audit
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./social-media">See social media <span aria-hidden="true">→</span></a>
@@ -176,7 +176,7 @@ include 'header.php';
       <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); font-weight:800; color:var(--text); margin-bottom:16px;">Stop publishing into the void.</h2>
       <p style="color:var(--muted); font-size:1.1rem; max-width:680px; margin:0 auto 28px; line-height:1.7;">Get a free content audit covering search gaps, sales objections, formats and the pieces already working for competitors.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=content" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Content Audit →</a>
+        <a href="./contact" data-goal="content" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Content Audit →</a>
         <a href="./social-media" class="btn" style="border-radius:99px; padding:16px 28px;">See Social Media</a>
       </div>
     </div>

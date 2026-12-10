@@ -2,6 +2,7 @@
 $page_title = "Digital Marketing Agency India | SEO, Google Ads & GEO | PS Digitise";
 $page_meta  = "PS Digitise is a Google-certified digital marketing agency in India. SEO rankings in 30–60 days, 0% markup Google Ads, and GEO — so your brand gets cited on ChatGPT,Claude, Perplexity & Gemini.";
 $body_class = "dma-page";
+$page_robots = 'noindex,follow'; // Paid-only Google Ads landing page: kept out of the organic index to avoid competing with the homepage for "digital marketing agency India".
 $faq_items  = [
     ['q' => 'What is GEO (Generative Engine Optimisation) and why is it essential?', 'a' => 'GEO prepares your brand to be recommended inside AI search models like ChatGPT, Claude, Perplexity AI, Google AI Overviews and Gemini. Rather than clicking traditional links, buyers now ask AI for top recommendations. GEO ensures your business is cited in those direct answers.'],
     ['q' => 'Do you charge any markup on Google Ads spend?', 'a' => 'No. You pay your advertising budget directly to Google Ads using your own company credit card or billing profile. PS Digitise charges a flat, transparent monthly management fee with 0% markup on ad spend.'],
@@ -302,7 +303,7 @@ include 'header.php';
   <div class="wrap">
     <div class="head center" data-r>
       <p class="eyebrow">Clear answers</p>
-      <h2 class="h2">Frequently asked <em class="serif grad">questions.</em></h2>
+      <h2 class="h2">Digital marketing questions, <em class="serif grad">answered.</em></h2>
     </div>
     <div class="faq" data-r>
       <details name="faq" open><summary>How quickly can we expect measurable results from this campaign?</summary><p>For Google Ads (PPC) campaigns, lead generation begins within 24 to 48 hours of campaign launch. For Technical SEO and Generative Engine Optimisation (GEO), ranking movement and citations on ChatGPT, Claude, and Perplexity manifest within 30 to 60 days.</p></details>

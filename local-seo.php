@@ -21,7 +21,7 @@ include 'header.php';
       <h1 class="h2">Dominate local search where <em class="serif grad">intent is highest.</em></h1>
       <p class="sub">Most local commercial inquiries go to the businesses in the top 3 on Google Maps. We optimize your Google Business Profile and local citation graph to win those positions.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=local">Contact to get seen
+        <a class="cta rim noglow live" href="./contact" data-goal="local">Contact to get seen
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./seo">Technical SEO<span aria-hidden="true">→</span></a>
@@ -111,7 +111,7 @@ include 'header.php';
         Get a free Local SEO Grid audit. We will map your business against competitors across a 15km geographic radius to identify ranking blind spots.
       </p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=local" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Local Audit →</a>
+        <a href="./contact" data-goal="local" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Local Audit →</a>
         <a href="./seo" class="btn" style="border-radius:99px; padding:16px 28px;">See Technical SEO</a>
       </div>
     </div>

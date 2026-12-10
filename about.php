@@ -1,6 +1,6 @@
 <?php
 $page_title = "About PS Digitise Digital | Performance Marketing Team";
-$page_meta = "The marketing division of PS Digitise LLP. One team for brand, SEO, Google Ads, Meta Ads, content and social. Google Certified Partner. Based in Trichy, India.";
+$page_meta = "The marketing division of PS Digitise LLP. One team for brand, SEO, Google Ads, Meta Ads, content and social. Google Certified Partner in Trichy, India.";
 $canonical_url = "https://dm.psdigitise.com/about";
 
 include 'header.php';
@@ -15,7 +15,7 @@ include 'header.php';
       <h1 class="h2">The marketing team that <em class="serif grad">owns the whole result.</em></h1>
       <p class="sub">We are the performance marketing division of PS Digitise LLP — one accountable team for brand, website, SEO, Google Ads, Meta Ads, content and social. No hand-offs. No white-labelling. No markup on your ad spend.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=growth">Book a free strategy call
+        <a class="cta rim noglow live" href="./contact" data-goal="growth">Book a free strategy call
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./case-studies">See @trichyads <span aria-hidden="true">→</span></a>

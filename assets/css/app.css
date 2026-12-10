@@ -1115,7 +1115,7 @@ html[data-theme="dark"] .i-moon,html[data-theme="light"] .i-sun{display:none}
 
 /* hero without the analyzer card */
 .hero-solo{grid-template-columns:1fr;min-height:auto;padding:clamp(88px,9vw,116px) 0 clamp(64px,7vw,92px);position:relative}
-.hero-solo h1{font-size:clamp(2.9rem,6.2vw,6.2rem);max-width:16ch}
+.hero-solo h1{font-size:clamp(2.9rem,6.2vw,6.2rem);max-width:22ch}
 .hero-solo .lede{max-width:54ch}
 .hero-solo .hero-copy{position:relative;z-index:2}
 
@@ -1486,7 +1486,7 @@ details p{padding:0 64px 30px 0;max-width:68ch;color:var(--muted);animation:fade
   -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12.5l4.5 4.5L19 7.5'/></svg>") center/contain no-repeat;
   mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12.5l4.5 4.5L19 7.5'/></svg>") center/contain no-repeat}
 .form{--r:44px;--go:.28;--gb:50px;--ro:1;--rw:2px;padding:clamp(26px,4vw,46px);background:linear-gradient(180deg,var(--frame-a),var(--frame-b))}
-.form h3{font-size:1.7rem;letter-spacing:-.03em}
+.form h2,.form h3{font-size:1.7rem;letter-spacing:-.03em}
 .form .s{margin-top:8px;color:var(--muted);font-size:.97rem}
 .fields{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
 .f{display:grid;gap:8px}.f.full{grid-column:1/-1}

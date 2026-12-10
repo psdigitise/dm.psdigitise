@@ -22,7 +22,7 @@ include 'header.php';
       <h1 class="h2">0% ad spend markup. <em class="serif grad">On every plan.</em></h1>
       <p class="sub">You pay Google and Meta directly. We charge a flat management fee. We never earn a commission on your media spend.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=growth">Claim my free 0% audit
+        <a class="cta rim noglow live" href="./contact" data-goal="growth">Claim my free 0% audit
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./#pricing">See pricing <span aria-hidden="true">→</span></a>
@@ -126,7 +126,7 @@ include 'header.php';
       <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); font-weight:800; color:var(--text); margin-bottom:16px;">Keep your media budget in your media budget.</h2>
       <p style="color:var(--muted); font-size:1.1rem; max-width:680px; margin:0 auto 28px; line-height:1.7;">Get a free audit with the 0% promise included. We will show you the account structure, the tracking gaps and the fee in writing.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=growth" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Audit →</a>
+        <a href="./contact" data-goal="growth" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Audit →</a>
         <a href="./google-ads" class="btn" style="border-radius:99px; padding:16px 28px;">See Google Ads</a>
       </div>
     </div>

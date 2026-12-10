@@ -21,7 +21,7 @@ include 'header.php';
       <h1 class="h2">High-Intent Google Ads with <em class="serif grad">zero agency markup.</em></h1>
       <p class="sub">Search, Display and Performance Max by certified specialists. AI keyword and bid testing. You own the account — pay Google directly. No agency markup on media.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=ads">Claim my Google Ads audit
+        <a class="cta rim noglow live" href="./contact" data-goal="ads">Claim my Google Ads audit
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./#pricing">View pricing <span aria-hidden="true">→</span></a>
@@ -140,7 +140,7 @@ include 'header.php';
           <li>Google Search Console management</li>
           <li>Monthly performance report</li>
         </ul>
-        <a class="btn" href="./contact?goal=ads">Get Started →</a>
+        <a class="btn" href="./contact" data-goal="ads">Get Started →</a>
       </article>
 
       <article class="plan card rim feat live" data-r data-spot style="--d:.08s">
@@ -158,7 +158,7 @@ include 'header.php';
           <li>Weekly WhatsApp updates</li>
           <li>Live performance dashboard</li>
         </ul>
-        <a class="btn solid" href="./contact?goal=ads">Get Started →</a>
+        <a class="btn solid" href="./contact" data-goal="ads">Get Started →</a>
         <p style="font-size:12px; color:var(--muted); margin-top:10px; line-height:1.5;">Minimum ad spend recommended: ₹20,000/month (paid directly to Google).</p>
       </article>
 
@@ -175,7 +175,7 @@ include 'header.php';
           <li>Monthly strategy review call</li>
           <li>Priority support &amp; response</li>
         </ul>
-        <a class="btn" href="./contact?goal=ads">Get Started →</a>
+        <a class="btn" href="./contact" data-goal="ads">Get Started →</a>
       </article>
     </div>
   </div>
@@ -206,7 +206,7 @@ include 'header.php';
       <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); font-weight:800; color:var(--text); margin-bottom:16px;">Burning budget on Google Ads without enough qualified leads?</h2>
       <p style="color:var(--muted); font-size:1.1rem; max-width:680px; margin:0 auto 28px; line-height:1.7;">Get a free, confidential 48-hour Google Ads audit. We'll inspect your search terms, Quality Scores, wasted spend, and tracking setup with zero obligation.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=ads" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Google Ads Audit →</a>
+        <a href="./contact" data-goal="ads" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Google Ads Audit →</a>
         <a href="./0-percent-markup" class="btn" style="border-radius:99px; padding:16px 28px;">See 0% Markup</a>
       </div>
     </div>

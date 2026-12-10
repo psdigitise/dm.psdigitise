@@ -21,7 +21,7 @@ include 'header.php';
       <h1 class="h2">Traditional SEO isn’t enough. <em class="serif grad">Be cited by AI.</em></h1>
       <p class="sub">More high-intent buyers now start inside ChatGPT, Perplexity and Google AI Overviews. We engineer your digital footprint so AI search can understand, trust and recommend your brand.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=geo">Check my AI visibility
+        <a class="cta rim noglow live" href="./contact" data-goal="geo">Check my AI visibility
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./seo#pricing">View pricing <span aria-hidden="true">→</span></a>

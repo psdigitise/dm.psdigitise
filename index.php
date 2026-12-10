@@ -48,7 +48,7 @@ include 'header.php';
         </h1>
         <p class="lede" data-in style="--d:.65s">Brand, website, SEO, local search, Google Ads, Meta Ads, content and social — joined up, not handed between vendors. Plus GEO so your brand is cited by ChatGPT and Perplexity, not just ranked on Google. Direct billing. 0% ad spend markup.</p>
         <div class="cta-row" data-in style="--d:.85s">
-            <a class="cta rim noglow live" id="heroCta" href="./contact?goal=growth">Get your free growth audit
+            <a class="cta rim noglow live" id="heroCta" href="./contact" data-goal="growth">Get your free growth audit
                 <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </a>
             <a class="hero-secondary-link" href="#story">See how it works <span aria-hidden="true">↓</span></a>
@@ -60,9 +60,9 @@ include 'header.php';
 <!-- ============ WHERE GROWTH LEAKS ============ -->
 <section class="section" id="story" aria-label="Where marketing leaks">
     <div class="wrap">
-        <div class="head center" data-r>
+        <div class="head center" data-r style="max-width:1000px">
             <p class="eyebrow">Where growth leaks</p>
-            <h2 class="h2">The problem is rarely the channel. <em class="serif grad">It’s the gaps between them.</em></h2>
+            <h2 class="h2">The problem is rarely the channel.<br><em class="serif grad">It’s the gaps between them.</em></h2>
             <p class="sub">A freelancer for the logo. An agency for SEO. Someone’s cousin for the website. The leaks usually appear where the work changes hands.</p>
         </div>
 
@@ -279,7 +279,7 @@ include 'header.php';
                     <li>Google Search Console management</li>
                     <li>Monthly performance report</li>
                 </ul>
-                <a class="btn" href="./contact?goal=growth">Get Started →</a>
+                <a class="btn" href="./contact" data-goal="growth">Get Started →</a>
             </article>
 
             <article class="plan card rim feat live" data-r data-spot style="--d:.08s">
@@ -297,7 +297,7 @@ include 'header.php';
                     <li>Weekly WhatsApp updates</li>
                     <li>Live performance dashboard</li>
                 </ul>
-                <a class="btn solid" href="./contact?goal=growth">Get Started →</a>
+                <a class="btn solid" href="./contact" data-goal="growth">Get Started →</a>
                 <p class="fine">Minimum ad spend recommended: ₹20,000/month (paid directly to Google).</p>
             </article>
 
@@ -314,7 +314,7 @@ include 'header.php';
                     <li>Monthly strategy review call</li>
                     <li>Priority support &amp; response</li>
                 </ul>
-                <a class="btn" href="./contact?goal=growth">Get Started →</a>
+                <a class="btn" href="./contact" data-goal="growth">Get Started →</a>
             </article>
         </div>
 

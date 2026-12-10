@@ -46,7 +46,7 @@ include 'header.php';
         <div>
           <p class="eyebrow" style="margin-bottom:10px;">Why this matters to you</p>
           <h2 style="font-size:clamp(1.5rem,2.4vw,2.1rem); font-weight:700; line-height:1.2; margin-bottom:16px; color:var(--text);">
-            Most agencies advise. <br>We already did it.
+            Most agencies post. <br>We built the <em class="serif grad">audience.</em>
           </h2>
           <p style="color:var(--muted); font-size:1rem; line-height:1.7; margin-bottom:14px;">
             @trichyads is our live content lab — an active Instagram and YouTube channel we built from zero. We know what hooks stop the scroll, what editing pace holds attention past 3 seconds, and what content structures actually convert viewers into followers and followers into leads.

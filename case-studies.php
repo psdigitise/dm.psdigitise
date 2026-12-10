@@ -1,5 +1,5 @@
 <?php
-$page_title = "@trichyads — Our Live Content Lab | PS Digitise Digital";
+$page_title = "Case Study: 120K Followers & 10M+ Views | PS Digitise";
 $page_meta = "How PS Digitise built @trichyads to 120K followers, 10 reels with 1M+ views each and 5.37K YouTube subscribers — our content lab.";
 $canonical_url = "https://dm.psdigitise.com/case-studies";
 
@@ -13,7 +13,7 @@ include 'header.php';
       <h1 class="h2">We built 120K followers <em class="serif grad">before we sold this.</em></h1>
       <p class="sub">120K Instagram followers and 10 reels with over a million views each. Every content format, hook and distribution tactic we recommend has been tested on our own audience first — not borrowed from a playbook.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=growth">Work with us
+        <a class="cta rim noglow live" href="./contact" data-goal="growth">Work with us
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./social-media">See social media <span aria-hidden="true">→</span></a>
@@ -125,7 +125,7 @@ include 'header.php';
       <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); font-weight:800; color:var(--text); margin-bottom:16px;">Want this engine pointed at your brand?</h2>
       <p style="color:var(--muted); font-size:1.1rem; max-width:680px; margin:0 auto 28px; line-height:1.7;">Get a free content audit. We will review your last 30 days of posts and show you the three changes most likely to lift reach and enquiries — within 48 hours.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=content" class="btn solid" style="border-radius:99px; padding:16px 32px;">Get my content audit →</a>
+        <a href="./contact" data-goal="content" class="btn solid" style="border-radius:99px; padding:16px 32px;">Get my content audit →</a>
         <a href="./social-media" class="btn" style="border-radius:99px; padding:16px 28px;">See social media</a>
       </div>
     </div>

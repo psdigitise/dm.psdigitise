@@ -20,7 +20,7 @@ include 'header.php';
       <h1 class="h2">Turn Social Media  <em class="serif grad">Attention Into Customers.</em></h1>
       <p class="sub">Facebook and Instagram campaigns for lead generation, retargeting and WhatsApp conversations. Direct billing. Full account ownership.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=meta">Get my free Meta ads audit
+        <a class="cta rim noglow live" href="./contact" data-goal="meta">Get my free Meta ads audit
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="./google-ads">See Google Ads <span aria-hidden="true">→</span></a>
@@ -126,7 +126,7 @@ include 'header.php';
       <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); font-weight:800; color:var(--text); margin-bottom:16px;">Ready to make Meta earn its place in the funnel?</h2>
       <p style="color:var(--muted); font-size:1.1rem; max-width:680px; margin:0 auto 28px; line-height:1.7;">Get a free Meta ads audit covering account structure, creative, tracking and lead quality.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=meta" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Meta Audit →</a>
+        <a href="./contact" data-goal="meta" class="btn solid" style="border-radius:99px; padding:16px 32px;">Claim Free Meta Audit →</a>
         <a href="./0-percent-markup" class="btn" style="border-radius:99px; padding:16px 28px;">See the 0% Promise</a>
       </div>
     </div>

@@ -26,7 +26,7 @@ $pages = [
     ['path' => '/case-studies',       'file' => 'case-studies.php',       'priority' => '0.8', 'freq' => 'monthly'],
     ['path' => '/about',              'file' => 'about.php',              'priority' => '0.8', 'freq' => 'monthly'],
     ['path' => '/contact',            'file' => 'contact.php',            'priority' => '0.8', 'freq' => 'monthly'],
-    ['path' => '/digital-marketing-agency-india', 'file' => 'digital-marketing-agency-india.php', 'priority' => '0.9', 'freq' => 'monthly'],
+    ['path' => '/privacy',            'file' => 'privacy.php',            'priority' => '0.3', 'freq' => 'yearly'],
 ];
 
 echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";

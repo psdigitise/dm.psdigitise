@@ -22,7 +22,7 @@ include 'header.php';
       <h1 class="h2">Websites built to convert, <em class="serif grad">not just exist.</em></h1>
       <p class="sub">New marketing websites, redesigns and landing pages for businesses that need the site to pull its weight — fast, mobile-first, SEO-ready and tracked before launch.</p>
       <div class="cta-row hero-cta">
-        <a class="cta rim noglow live" href="./contact?goal=web">Get a free website audit
+        <a class="cta rim noglow live" href="./contact" data-goal="web">Get a free website audit
           <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
         <a class="hero-secondary-link" href="#pricing">View pricing <span aria-hidden="true">→</span></a>
@@ -222,7 +222,7 @@ include 'header.php';
           <li>Delivered in 3–4 weeks</li>
           <li>30 days post-launch support</li>
         </ul>
-        <a class="btn solid" href="./contact?goal=web">Start with Starter →</a>
+        <a class="btn solid" href="./contact" data-goal="web">Start with Starter →</a>
       </article>
 
       <article class="plan card rim" data-r data-spot style="--d:.08s">
@@ -237,7 +237,7 @@ include 'header.php';
           <li>Full GA4 and conversion setup</li>
           <li>Copy structure support</li>
         </ul>
-        <a class="btn" href="./contact?goal=web">Request a scope →</a>
+        <a class="btn" href="./contact" data-goal="web">Request a scope →</a>
       </article>
 
       <article class="plan card rim" data-r data-spot style="--d:.16s">
@@ -252,7 +252,7 @@ include 'header.php';
           <li>Analytics and tracking continuity</li>
           <li>30-day post-launch monitoring</li>
         </ul>
-        <a class="btn" href="./contact?goal=web">Plan my redesign →</a>
+        <a class="btn" href="./contact" data-goal="web">Plan my redesign →</a>
       </article>
     </div>
     <p style="text-align:center; color:var(--muted); font-size:0.9rem; margin-top:22px;">Prices exclude GST. Hosting, domain and paid plugins are billed at actual cost unless included in the written scope.</p>
@@ -284,7 +284,7 @@ include 'header.php';
       <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); font-weight:800; color:var(--text); margin-bottom:16px;">Is your website pulling its weight?</h2>
       <p style="color:var(--muted); font-size:1.1rem; max-width:680px; margin:0 auto 28px; line-height:1.7;">Get a free website audit covering speed, mobile experience, SEO structure, tracking and the biggest conversion gaps — sent within 48 hours.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <a href="./contact?goal=web" class="btn solid" style="border-radius:99px; padding:16px 32px;">Get my website audit →</a>
+        <a href="./contact" data-goal="web" class="btn solid" style="border-radius:99px; padding:16px 32px;">Get my website audit →</a>
         <a href="#pricing" class="btn" style="border-radius:99px; padding:16px 28px;">View pricing</a>
       </div>
     </div>

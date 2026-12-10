@@ -2,6 +2,8 @@
 http_response_code(500);
 $page_title = 'Server Error | PS Digitise Digital';
 $page_meta  = 'Something went wrong on our end. We are looking into it.';
+$page_robots = 'noindex,follow';
+$canonical_url = '';
 $body_class = 'error-page';
 include __DIR__ . '/header.php';
 ?>

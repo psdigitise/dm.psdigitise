@@ -2,6 +2,8 @@
 http_response_code(404);
 $page_title = 'Page Not Found | PS Digitise Digital';
 $page_meta  = 'The page you are looking for has moved or no longer exists.';
+$page_robots = 'noindex,follow';
+$canonical_url = '';
 $body_class = 'error-page';
 include __DIR__ . '/header.php';
 ?>

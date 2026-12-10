@@ -4,6 +4,7 @@ require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/security.php';
 $page_title = $page_title ?? "Digital Marketing Agency | PS Digitise Digital";
 $page_meta = $page_meta ?? "One team for brand, web design, SEO, Google Ads, Meta Ads, content and social. 0% ad markup and GEO-first execution from Trichy, India.";
+$page_robots = $page_robots ?? 'index,follow,max-image-preview:large';
 $body_class = $body_class ?? '';
 
 // Canonical fallback: never include query strings or the .php extension.
@@ -219,9 +220,11 @@ $schema_graph = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title><?= htmlspecialchars($page_title) ?></title>
     <meta name="description" content="<?= htmlspecialchars($page_meta) ?>">
-    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="robots" content="<?= htmlspecialchars($page_robots) ?>">
     <meta name="google-site-verification" content="zi3tcwfKqvN1lAe44-6TZs6U1m0zWWb4VUAYOwCK1oc" />
+    <?php if ($canonical_url !== ''): ?>
     <link rel="canonical" href="<?= htmlspecialchars($canonical_url) ?>">
+    <?php endif; ?>
     <meta name="theme-color" content="#040405">
     <link rel="icon" type="image/png" href="./assets/images/Psd-Favicon.png">
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs manifest">
@@ -258,7 +261,7 @@ $schema_graph = [
     <meta property="og:site_name" content="PS Digitise Digital">
     <meta property="og:title" content="<?= htmlspecialchars($page_title) ?>">
     <meta property="og:description" content="<?= htmlspecialchars($page_meta) ?>">
-    <meta property="og:url" content="<?= htmlspecialchars($canonical_url) ?>">
+    <meta property="og:url" content="<?= htmlspecialchars($canonical_url !== '' ? $canonical_url : $site_url . $request_path) ?>">
     <meta property="og:image" content="<?= htmlspecialchars($og_image) ?>">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">

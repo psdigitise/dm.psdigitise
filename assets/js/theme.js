@@ -585,7 +585,15 @@
     });
   }
 
-  /* ---------- Hero CTA service + pricing plan pre-selection (?goal= / ?plan=) ---------- */
+  /* ---------- Hero CTA service + pricing plan pre-selection (?goal= / ?plan= / data-goal) ---------- */
+  // CTA buttons carry data-goal instead of ?goal= so internal links point at the
+  // canonical /contact URL. The choice is remembered for the next page view.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[data-goal]') : null;
+    if (!a) return;
+    try { sessionStorage.setItem('psd_goal', a.getAttribute('data-goal')); } catch (err) {}
+  }, true);
+
   (function(){
     var goal=$('#f-goal'), budget=$('#f-budget');
     if(!goal && !budget) return;
@@ -629,7 +637,11 @@
         markup:'Full growth audit'
       };
       var goalKey=params.get('goal');
+      if(!goalKey){
+        try { goalKey = sessionStorage.getItem('psd_goal'); } catch (err) {}
+      }
       if(goalKey && map[goalKey]) setSelect(goal,map[goalKey]);
+      try { sessionStorage.removeItem('psd_goal'); } catch (err) {}
       setPlan(params.get('plan'));
     }
 
@@ -694,6 +706,7 @@
     .then(function(r) { return r.json(); })
     .then(function(data) {
       if (data.success) {
+        if (window.psdTrackLead) window.psdTrackLead(form, form.id || 'auditForm');
         if (err) err.classList.remove('show');
         if (ok) ok.hidden = false;
         btn.style.display = 'none';

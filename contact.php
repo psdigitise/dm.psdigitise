@@ -45,7 +45,7 @@ include 'header.php';
       <?= csrf_field() ?>
       <input type="hidden" name="form_type" value="contactPageInquiry">
       <input type="text" name="website_hp" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <h3>Direct Inquiry</h3>
+      <h2>Direct Inquiry</h2>
       <p class="s">Fill out your details below — our senior growth director will review your domain.</p>
       <div class="form-msg-box form-msg-error" role="alert"></div>
       <div class="fields">
@@ -93,6 +93,36 @@ include 'header.php';
         </div>
       </div>
     </form>
+  </div>
+</section>
+
+<section class="section" aria-label="What happens after you submit">
+  <div class="wrap">
+    <div class="head center" data-r>
+      <p class="eyebrow">What happens next</p>
+      <h2 class="h2">Three steps, <em class="serif grad">no pressure.</em></h2>
+      <p class="sub">You will not get a generic proposal. Before we reply, we look at what is already working, what is leaking traffic or spend, and which channel deserves the next rupee.</p>
+    </div>
+
+    <div class="bento">
+      <article class="card rim" data-r data-spot>
+        <p class="n">01</p>
+        <h3 class="card-title">We look before we talk</h3>
+        <p class="card-desc">Within 48 hours we review your domain, ads account or content, so the first conversation is about your numbers rather than a template.</p>
+      </article>
+      <article class="card rim" data-r data-spot>
+        <p class="n">02</p>
+        <h3 class="card-title">A senior strategist, not a sales rep</h3>
+        <p class="card-desc">One 30-minute call with the person who would run the work. You get findings and trade-offs, not a slide deck.</p>
+      </article>
+      <article class="card rim" data-r data-spot>
+        <p class="n">03</p>
+        <h3 class="card-title">A roadmap you can keep</h3>
+        <p class="card-desc">Priority fixes, realistic timelines and honest expectations. It is yours whether you work with us or not.</p>
+      </article>
+    </div>
+
+    <p class="sub" style="max-width:680px;margin:28px auto 0;text-align:center;">No lock-in, no junior account manager, no discovery-call theatre. If we are not the right fit, we will say so and point you to someone who is.</p>
   </div>
 </section>
 
