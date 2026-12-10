@@ -1,6 +1,6 @@
 <?php
 $page_title = "Content Creation for Reels, Video & Blogs | PS Digitise";
-$page_meta = "Reels, festival posts, product shoots, video scripts and SEO blogs for brands that need content that gets found and shared. Tested on @trichyads first.";
+$page_meta = "Reels, festival posts, product shoots, video scripts and SEO blogs for brands that need content that gets found and shared. Tested on @trichyads.";
 $canonical_url = "https://dm.psdigitise.com/content-creation";
 
 $faq_items = [

@@ -3,10 +3,7 @@ RewriteEngine On
 
 # ============================================================
 # HTTPS ENFORCEMENT (Production only, skip for local development)
-# TEMP: dm.psdigitise.com is exempt for http testing.
-#       REMOVE the dm line before go-live.
 # ============================================================
-RewriteCond %{HTTP_HOST} !^dm\.psdigitise\.com$ [NC]
 RewriteCond %{HTTP_HOST} !^localhost [NC]
 RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
 RewriteCond %{HTTP_HOST} !^192\.168\. [NC]
@@ -124,8 +121,8 @@ RewriteRule ^mailtest\.php$ - [F,L]
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
-    # TEMP: HSTS is not sent for dm.psdigitise.com (http testing). Remove the expr condition before go-live.
-    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" "expr=%{HTTP_HOST} != 'dm.psdigitise.com'"
+    # HSTS: sent on every host (HTTPS only — browsers ignore it over plain HTTP)
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
     Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
     Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://www.googleapis.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.facebook.com https://www.googletagmanager.com https://www.clarity.ms https://c.clarity.ms https://psdigitise.com; connect-src 'self' https://www.google.com https://www.google-analytics.com https://analytics.google.com https://www.facebook.com https://www.clarity.ms https://c.clarity.ms https://n.clarity.ms https://www.googleapis.com https://api.allorigins.win https://corsproxy.io https://api.codetabs.com; frame-src https://www.googletagmanager.com https://www.google.com; object-src 'none'; base-uri 'self';"
 </IfModule>

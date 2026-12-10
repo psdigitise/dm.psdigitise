@@ -1,6 +1,6 @@
 <?php
 $page_title = "About PS Digitise Digital | Performance Marketing Team";
-$page_meta = "The marketing division of PS Digitise LLP. One team for brand, SEO, Google Ads, Meta Ads, content and social. Google Certified Partner in Trichy, India.";
+$page_meta = "PS Digitise LLP's marketing team: brand, SEO, Google Ads, Meta Ads, content and social. Google Certified Partner in Trichy, India.";
 $canonical_url = "https://dm.psdigitise.com/about";
 
 include 'header.php';
