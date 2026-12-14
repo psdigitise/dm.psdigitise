@@ -567,6 +567,7 @@ $schema_graph = [
         </nav>
 
         <div class="nav-actions">
+            <a class="nav-cta" href="./contact">Free audit</a>
             <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to light theme"
                 aria-pressed="false">
                 <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
@@ -634,7 +635,7 @@ $schema_graph = [
 
         <div class="mob-drawer-contact">
             <a href="tel:+919952476974">Call us</a>
-            <a href="https://wa.me/+919952476974" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://wa.me/919952476974" target="_blank" rel="noopener">WhatsApp</a>
         </div>
 
         <a href="./contact" class="mob-cta">

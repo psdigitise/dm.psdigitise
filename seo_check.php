@@ -244,15 +244,33 @@ function onpage_check(string $html, string $finalUrl, string $host): ?array {
     }
 
     $tl = mb_strlen($title); $dl = mb_strlen($desc);
+    if ($tl === 0) {
+        $titleIssue = 'Title tag is missing';
+    } elseif ($tl < 15) {
+        $titleIssue = 'Title tag is too short (' . $tl . ' chars; aim for 15-65)';
+    } elseif ($tl > 65) {
+        $titleIssue = 'Title tag is too long (' . $tl . ' chars; aim for 15-65)';
+    } else {
+        $titleIssue = 'Title tag length looks good';
+    }
+    if ($dl === 0) {
+        $descIssue = 'Meta description is missing';
+    } elseif ($dl < 70) {
+        $descIssue = 'Meta description is too short (' . $dl . ' chars; aim for 70-170)';
+    } elseif ($dl > 170) {
+        $descIssue = 'Meta description is too long (' . $dl . ' chars; aim for 70-170)';
+    } else {
+        $descIssue = 'Meta description length looks good';
+    }
     $checks = [
         ['g' => 'Technical',    'w' => 15, 'ok' => (strpos($finalUrl, 'https://') === 0), 't' => 'Site is not served over secure HTTPS'],
-        ['g' => 'Technical',    'w' => 12, 'ok' => (strpos($robots, 'noindex') === false),       't' => 'Search crawlers blocked by robots noindex'],
-        ['g' => 'Technical',    'w' => 10, 'ok' => $hasViewport,                            't' => 'Mobile viewport tag missing or unoptimized'],
-        ['g' => 'Meta tags',    'w' => 15, 'ok' => $tl >= 15 && $tl <= 65,                  't' => 'Title tag is missing or not ideal length'],
-        ['g' => 'Meta tags',    'w' => 12, 'ok' => $dl >= 70 && $dl <= 170,                 't' => 'Meta description missing or suboptimal'],
-        ['g' => 'Structure',    'w' => 10, 'ok' => $h1s === 1,                              't' => $h1s > 1 ? 'Multiple H1 tags dilute topical focus' : 'Missing primary H1 heading'],
-        ['g' => 'Structure',    'w' => 10, 'ok' => $imgCount === 0 || $withAlt / $imgCount >= 0.8, 't' => 'Images missing descriptive alt tags'],
-        ['g' => 'AI Readiness', 'w' => 16, 'ok' => $hasSchema,                              't' => 'No Schema.org structured data for AI engines'],
+        ['g' => 'Technical',    'w' => 12, 'ok' => (strpos($robots, 'noindex') === false),       't' => 'Search crawlers are blocked by a noindex robots directive'],
+        ['g' => 'Technical',    'w' => 10, 'ok' => $hasViewport,                            't' => 'Mobile viewport meta tag is missing'],
+        ['g' => 'Meta tags',    'w' => 15, 'ok' => $tl >= 15 && $tl <= 65,                  't' => $titleIssue],
+        ['g' => 'Meta tags',    'w' => 12, 'ok' => $dl >= 70 && $dl <= 170,                 't' => $descIssue],
+        ['g' => 'Structure',    'w' => 10, 'ok' => $h1s === 1,                              't' => $h1s > 1 ? 'Multiple H1 tags found (' . $h1s . '); use one primary H1' : 'Primary H1 heading is missing'],
+        ['g' => 'Structure',    'w' => 10, 'ok' => $imgCount === 0 || $withAlt / $imgCount >= 0.8, 't' => 'Some images are missing descriptive alt text (' . $withAlt . ' of ' . $imgCount . ' have alt)'],
+        ['g' => 'AI Readiness', 'w' => 16, 'ok' => $hasSchema,                              't' => 'No Schema.org structured data (JSON-LD) found'],
     ];
     $grp = function (string $g) use ($checks): int {
         $a = $b = 0;

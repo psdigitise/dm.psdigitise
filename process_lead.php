@@ -93,8 +93,6 @@ if ($website !== '') {
     $host = parse_url($w, PHP_URL_HOST);
     if (!filter_var($w, FILTER_VALIDATE_URL) || !$host || !preg_match('/^[a-z0-9.\-]+\.[a-z]{2,}$/i', $host))
         $errors['website_url'] = 'Please enter a valid website URL (e.g. https://example.com).';
-} elseif ($formType === 'contactPageInquiry') {
-    $errors['website_url'] = 'Please enter your website URL.';
 }
 if ($service === '' || mb_strlen($service) > 150)                  $errors['service'] = 'Please choose where we should start.';
 if ($errors) out(false, 'Please correct the highlighted fields.', ['errors' => $errors]);

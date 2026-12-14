@@ -153,7 +153,7 @@ include 'header.php';
     <div data-r>
       <p class="eyebrow">Start your social presence</p>
       <h2 class="h2">Ready to build a social media presence that actually works?</h2>
-      <p class="sub">Tell us about your brand and audience. We'll review your current social presence and send a content strategy proposal within 24 hours.</p>
+      <p class="sub">Tell us about your brand and audience. We'll review your current social presence and send a content strategy proposal within 48 hours.</p>
       <ul class="checks" style="margin-top:28px;">
         <li>Strategy built on what we've proven at 120K scale</li>
         <li>Content calendar delivered before month starts</li>

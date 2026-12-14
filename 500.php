@@ -17,7 +17,7 @@ include __DIR__ . '/header.php';
                 <a class="cta rim noglow" href="./">Back to home
                     <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
                 </a>
-                <a class="hero-secondary-link" href="https://wa.me/9952476974" target="_blank" rel="noopener">WhatsApp us <span aria-hidden="true">→</span></a>
+                <a class="hero-secondary-link" href="https://wa.me/919952476974" target="_blank" rel="noopener">WhatsApp us <span aria-hidden="true">→</span></a>
             </div>
         </div>
     </div>

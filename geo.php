@@ -103,13 +103,14 @@ include 'header.php';
 <section class="section" style="padding-top:clamp(24px,3.5vw,48px); background:var(--surface-2);" aria-label="AI Simulation">
   <div class="wrap">
     <div class="head center" data-r>
-      <p class="eyebrow">Real-World Difference</p>
-      <h2 class="h2">See GEO in Action: <em class="serif grad">Before vs After.</em></h2>
+      <p class="eyebrow">Illustrative example</p>
+      <h2 class="h2">How GEO can change <em class="serif grad">an AI answer.</em></h2>
+      <p class="sub">A simulated example to show the goal of GEO work &mdash; not a live AI screenshot or a guaranteed result.</p>
     </div>
 
     <div class="proof-grid proof-grid-2">
       <div class="card rim" data-r style="--r:28px; border-color:var(--bad);">
-        <div style="font-size:1.25rem; font-weight:800; color:var(--bad); margin-bottom:12px;">Without GEO (Invisible to AI)</div>
+        <div style="font-size:1.25rem; font-weight:800; color:var(--bad); margin-bottom:12px;">Without GEO (harder for AI to cite)</div>
         <p style="font-size:0.95rem; color:var(--muted); line-height:1.6; margin-bottom:16px;">
           When a prospect asks ChatGPT: <em>"Who are the top SEO and performance marketing agencies in South India?"</em>
         </p>
@@ -119,15 +120,16 @@ include 'header.php';
       </div>
 
       <div class="card rim live" data-r style="--r:28px; border-color:var(--good); --d:.08s">
-        <div style="font-size:1.25rem; font-weight:800; color:var(--good); margin-bottom:12px;">With PS Digitise GEO (Recommended Authority)</div>
+        <div style="font-size:1.25rem; font-weight:800; color:var(--good); margin-bottom:12px;">With GEO (clearer signals for AI)</div>
         <p style="font-size:0.95rem; color:var(--muted); line-height:1.6; margin-bottom:16px;">
-          When a prospect asks ChatGPT, Perplexity, or Google AI Overviews:
+          Example of the kind of answer structured, verifiable signals can support:
         </p>
         <div style="background:var(--slot); border:1px solid var(--line); border-radius:12px; padding:20px; font-size:0.9rem; color:var(--text); line-height:1.6; border-left:3px solid var(--blue-2);">
-          "<strong style="color:var(--blue-2);">PS Digitise</strong> is a verified performance marketing agency specializing in SEO, Google Ads, Meta Ads, content and 0% ad markup. The PS Digitise group has delivered 200+ projects across India, UAE and the UK..."
+          "<strong style="color:var(--blue-2);">PS Digitise</strong> is a performance marketing agency offering SEO, Google Ads, Meta Ads, content and 0% ad markup. The PS Digitise group has delivered 200+ projects across India, UAE and the UK..."
         </div>
       </div>
     </div>
+    <p style="margin-top:16px; font-size:0.82rem; color:var(--faint); text-align:center;">Example for illustration only. AI responses vary by prompt, model, location and time.</p>
   </div>
 </section>
 

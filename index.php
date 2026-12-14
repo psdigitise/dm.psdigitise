@@ -175,8 +175,8 @@ include 'header.php';
 <section class="section" id="results" style="padding-top:clamp(24px,3.5vw,48px)" aria-label="Proof">
     <div class="wrap">
         <div class="head" data-r>
-            <p class="eyebrow">Real clients. Real numbers.</p>
-            <h2 class="h2">Proof that one team <em class="serif grad">actually works.</em></h2>
+            <p class="eyebrow">Proof you can verify</p>
+            <h2 class="h2">Signals that one team <em class="serif grad">actually shows up.</em></h2>
         </div>
         <div class="proof-grid">
             <article class="card rim" data-r data-spot>
@@ -211,11 +211,11 @@ include 'header.php';
             <p class="eyebrow">The trust promise</p>
             <h2 class="h2">0% ad spend markup. <em class="serif grad">On every plan. Always.</em></h2>
             <p class="sub" style="max-width:800px;">Most agencies charge 15–20% commission on your ad spend. That means they earn more when you spend more — even if the campaign is losing money. We charge a flat retainer. You pay Google and Meta directly. Zero commission on media.</p>
-            <div class="tbl-wrap rim" data-r style="margin-top:24px; max-width:760px;">
+            <div class="tbl-wrap tbl-stack rim" data-r style="margin-top:24px; max-width:760px;">
                 <div class="tbl-scroll">
                     <table>
                         <tbody>
-                            <tr><td>Traditional agency</td><td>15–20% commission on media</td></tr>
+                            <tr><td>Traditional agency</td><td>15&ndash;20% commission on media</td></tr>
                             <tr><td>Freelancer</td><td>Varies / often opaque</td></tr>
                             <tr><td class="ps">PS Digitise</td><td class="ps">0% markup. Direct billing. Always.</td></tr>
                         </tbody>
@@ -328,7 +328,7 @@ include 'header.php';
         <div class="checker-copy" data-r>
             <p class="eyebrow">Not ready for a call?</p>
             <h2 class="h2">Run the instant <em class="serif grad">SEO check.</em></h2>
-            <p class="sub">Run a free live audit on any URL — real Google Lighthouse data in about 20 seconds. The same scan feeds the full review.</p>
+            <p class="sub">Run a free quick on-page SEO check on any URL. We scan your title, meta tags, headings, crawlability and structured data in about 20 seconds.</p>
         </div>
 
         <div class="tilt" id="tilt" data-r style="--d:.1s">
@@ -345,8 +345,8 @@ include 'header.php';
                         <p class="lab">Live SEO check</p>
                         <div class="mid">
                             <p class="idle-h">Paste your website. <em class="serif grad">See where you stand.</em></p>
-                            <p class="idle-s">Free · about 20 seconds · real Google Lighthouse data</p>
-                            <div class="chips"><span>SEO score</span><span>Speed</span><span>Best practices</span><span>AI readiness</span></div>
+                            <p class="idle-s">Free � about 20 seconds � quick on-page check</p>
+                            <div class="chips"><span>SEO score</span><span>Meta tags</span><span>Structure</span><span>AI readiness</span></div>
                         </div>
                     </div>
 
@@ -355,7 +355,7 @@ include 'header.php';
                         <ul class="steps" id="steps">
                             <li>Connecting to your site</li>
                             <li>Reading title, meta tags &amp; headings</li>
-                            <li>Checking mobile speed &amp; Core Web Vitals</li>
+                            <li>Checking crawlability &amp; mobile basics</li>
                             <li>Testing crawlability &amp; indexing</li>
                             <li>Calculating your SEO score</li>
                         </ul>
@@ -384,12 +384,12 @@ include 'header.php';
 
                 <div class="slot rim s3">
                     <p id="s3Text"><b>Prefer to talk first?</b>Free audit on WhatsApp</p>
-                    <a class="wa" id="waBtn" href="https://wa.me/9952476974" target="_blank" rel="noopener">Free audit
+                    <a class="wa" id="waBtn" href="https://wa.me/919952476974" target="_blank" rel="noopener">Free audit
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </a>
                 </div>
             </div>
-            <p class="cap" id="capText">Live SEO check · powered by real page data</p>
+            <p class="cap" id="capText">Quick on-page SEO check � powered by live page data</p>
         </div>
     </div>
 </section>

@@ -33,7 +33,7 @@ include 'header.php';
         </div>
 
         <div style="margin-top:10px;">
-          <a class="wa" href="https://wa.me/9952476974" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:99px; background:#25D366; color:#040405; font-weight:700; text-decoration:none;">
+          <a class="wa" href="https://wa.me/919952476974" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:99px; background:#25D366; color:#040405; font-weight:700; text-decoration:none;">
             Chat on WhatsApp Growth Desk ↗
           </a>
         </div>
@@ -52,7 +52,7 @@ include 'header.php';
         <div class="f"><label for="f-name">Full name *</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" maxlength="100" required><small class="field-err" data-for="name" role="alert"></small></div>
         <div class="f"><label for="f-email">Email address *</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" maxlength="150" required><small class="field-err" data-for="email" role="alert"></small></div>
         <div class="f"><label for="f-phone">Phone number *</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210" maxlength="25" required><small class="field-err" data-for="phone" role="alert"></small></div>
-        <div class="f"><label for="f-site">Website URL *</label><input id="f-site" name="website_url" type="text" inputmode="url" autocomplete="url" placeholder="https://yourwebsite.com" maxlength="255" required><small class="field-err" data-for="website_url" role="alert"></small></div>
+        <div class="f"><label for="f-site">Website URL <span style="font-weight:500;color:var(--faint);">(optional)</span></label><input id="f-site" name="website_url" type="text" inputmode="url" autocomplete="url" placeholder="https://yourwebsite.com (if you have one)" maxlength="255"><small class="field-err" data-for="website_url" role="alert"></small></div>
         <div class="f full"><label for="f-goal">Where should we start? *</label>
           <select id="f-goal" name="service" required>
             <option value="Full growth audit">Full growth audit (recommended)</option>
@@ -69,8 +69,9 @@ include 'header.php';
           </select><small class="field-err" data-for="service" role="alert"></small></div>
         <div class="f full"><label for="f-budget">Monthly marketing budget</label>
           <select id="f-budget" name="budget">
+            <option value="" selected>Select a range</option>
             <option>₹15,000 – ₹35,000 / month</option>
-            <option selected>₹35,000 – ₹75,000 / month (Recommended)</option>
+            <option>₹35,000 – ₹75,000 / month</option>
             <option>₹75,000+ / month</option>
             <option>One-time project</option>
             <option>Not sure yet</option>

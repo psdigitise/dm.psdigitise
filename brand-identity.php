@@ -144,7 +144,7 @@ include 'header.php';
     <div data-r>
       <p class="eyebrow">Start your project</p>
       <h2 class="h2">Ready to redesign your product or refresh your brand?</h2>
-      <p class="sub">Tell us what you need. We'll review your existing product or brand and send a design proposal within 24 hours.</p>
+      <p class="sub">Tell us what you need. We'll review your existing product or brand and send a design proposal within 48 hours.</p>
       <ul class="checks" style="margin-top:28px;">
         <li>First concept directions in 5 business days</li>
         <li>100% Figma source file transfer on approval</li>

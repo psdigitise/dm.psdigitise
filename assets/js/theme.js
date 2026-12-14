@@ -292,15 +292,26 @@
     var hasSchema = !!q('script[type="application/ld+json" i]');
     var hasOg = !!q('meta[property="og:title" i]');
 
+    var tl = title.length;
+    var dl = desc.length;
+    var titleIssue = !title
+      ? 'Title tag is missing'
+      : (tl < 15 ? 'Title tag is too short (' + tl + ' chars; aim for 15-65)'
+      : (tl > 65 ? 'Title tag is too long (' + tl + ' chars; aim for 15-65)' : 'Title tag length looks good'));
+    var descIssue = !desc
+      ? 'Meta description is missing'
+      : (dl < 70 ? 'Meta description is too short (' + dl + ' chars; aim for 70-170)'
+      : (dl > 170 ? 'Meta description is too long (' + dl + ' chars; aim for 70-170)' : 'Meta description length looks good'));
+
     var checks = [
       { g: 'Technical', w: 15, ok: u.protocol === 'https:', t: 'Site is not served over secure HTTPS' },
-      { g: 'Technical', w: 12, ok: !/noindex/.test(robots), t: 'Search crawlers blocked by robots noindex' },
-      { g: 'Technical', w: 10, ok: !!q('meta[name="viewport" i]'), t: 'Mobile viewport tag missing or unoptimized' },
-      { g: 'Meta tags', w: 15, ok: !!title && title.length >= 15 && title.length <= 65, t: 'Title tag is missing or not ideal length' },
-      { g: 'Meta tags', w: 12, ok: !!desc && desc.length >= 70 && desc.length <= 170, t: 'Meta description missing or suboptimal' },
-      { g: 'Structure', w: 10, ok: h1s === 1, t: h1s > 1 ? 'Multiple H1 tags dilute topical focus' : 'Missing primary H1 heading' },
-      { g: 'Structure', w: 10, ok: !imgs.length || withAlt / imgs.length >= 0.8, t: 'Images missing descriptive alt tags' },
-      { g: 'AI Readiness', w: 16, ok: hasSchema, t: 'No Schema.org structured data for AI engines' }
+      { g: 'Technical', w: 12, ok: !/noindex/.test(robots), t: 'Search crawlers are blocked by a noindex robots directive' },
+      { g: 'Technical', w: 10, ok: !!q('meta[name="viewport" i]'), t: 'Mobile viewport meta tag is missing' },
+      { g: 'Meta tags', w: 15, ok: !!title && tl >= 15 && tl <= 65, t: titleIssue },
+      { g: 'Meta tags', w: 12, ok: !!desc && dl >= 70 && dl <= 170, t: descIssue },
+      { g: 'Structure', w: 10, ok: h1s === 1, t: h1s > 1 ? 'Multiple H1 tags found (' + h1s + '); use one primary H1' : 'Primary H1 heading is missing' },
+      { g: 'Structure', w: 10, ok: !imgs.length || withAlt / imgs.length >= 0.8, t: 'Some images are missing descriptive alt text (' + withAlt + ' of ' + imgs.length + ' have alt)' },
+      { g: 'AI Readiness', w: 16, ok: hasSchema, t: 'No Schema.org structured data (JSON-LD) found' }
     ];
 
     function grp(g){

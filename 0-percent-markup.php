@@ -46,16 +46,31 @@ include 'header.php';
       <p class="sub">A commission model rewards the agency when you spend more. A flat fee rewards us when your acquisition cost goes down.</p>
     </div>
 
-    <div class="tbl-wrap rim" data-r>
+        <div class="tbl-wrap tbl-stack rim" data-r>
       <div class="tbl-scroll">
         <table>
           <thead>
             <tr><th scope="col">Model</th><th scope="col">How the agency earns</th><th scope="col">Incentive</th><th scope="col" class="ps"><span>PS Digitise</span></th></tr>
           </thead>
           <tbody>
-            <tr><td>Traditional agency</td><td>15–20% of media spend, often on top of a retainer</td><td>Increase spend, even when ROI is weak</td><td class="ps">Not our model</td></tr>
-            <tr><td>Freelancer</td><td>Varies; sometimes opaque</td><td>Depends on the individual</td><td class="ps">Flat fee, written scope</td></tr>
-            <tr><td>PS Digitise</td><td>Flat management fee</td><td>Lower cost per qualified lead</td><td class="ps">0% media markup</td></tr>
+            <tr>
+              <td data-label="Model">Traditional agency</td>
+              <td data-label="How the agency earns">15&ndash;20% of media spend, often on top of a retainer</td>
+              <td data-label="Incentive">Increase spend, even when ROI is weak</td>
+              <td class="ps" data-label="PS Digitise">Not our model</td>
+            </tr>
+            <tr>
+              <td data-label="Model">Freelancer</td>
+              <td data-label="How the agency earns">Varies; sometimes opaque</td>
+              <td data-label="Incentive">Depends on the individual</td>
+              <td class="ps" data-label="PS Digitise">Flat fee, written scope</td>
+            </tr>
+            <tr>
+              <td data-label="Model">PS Digitise</td>
+              <td data-label="How the agency earns">Flat management fee</td>
+              <td data-label="Incentive">Lower cost per qualified lead</td>
+              <td class="ps" data-label="PS Digitise">0% media markup</td>
+            </tr>
           </tbody>
         </table>
       </div>
