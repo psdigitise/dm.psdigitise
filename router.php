@@ -8,7 +8,7 @@
 $path = rawurldecode(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/');
 
 // Block dotfiles, internal folders, config/diagnostic files, archives, logs
-if (preg_match('#(^|/)\.|^/PHPMailer-master/|^/knowledge|^/(mailtest|config)\.php$|\.(sql|zip|rar|tar|gz|bak|ini|log|env)$#i', $path)) {
+if (preg_match('#(^|/)\.|^/_private/|^/PHPMailer-master/|^/knowledge|^/(mailtest|db_check|config|db_config|mail_config)\.php$|\.(sql|zip|rar|tar|gz|bak|ini|log|env)$#i', $path)) {
     http_response_code(403);
     exit('Forbidden');
 }

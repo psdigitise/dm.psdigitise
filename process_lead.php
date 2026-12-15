@@ -151,7 +151,7 @@ function newMailer(array $cfg): PHPMailer {
 // ---- Lead storage (MySQL). Never blocks the form: any DB problem is logged and mail still goes out. ----
 function lead_log(string $msg): void {
     error_log('[process_lead] ' . $msg);
-    @file_put_contents(__DIR__ . '/db_error.log', date('c') . ' ' . $msg . "\n", FILE_APPEND);   // .log files are blocked from web access
+    @file_put_contents(__DIR__ . '/_private/db_error.log', date('c') . ' ' . $msg . "\n", FILE_APPEND);   // .log files are blocked from web access
 }
 function lead_db(): ?PDO {
     static $pdo = false;

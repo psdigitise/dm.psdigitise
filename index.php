@@ -197,7 +197,7 @@ include 'header.php';
                 <div class="metric-box"><b>120K</b><span>Instagram followers</span></div>
                 <p class="proof-kicker">Our own media lab · @trichyads</p>
                 <h3>Built in public — every framework tested on our own audience</h3>
-                <p>120K Instagram followers, 10 reels with over a million views each, 5.37K YouTube subscribers. Every content system we recommend has been tested on @trichyads first.</p>
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 16px;text-align:center;"><div style="border:1px solid var(--line);border-radius:12px;padding:10px 6px;"><b style="display:block;font-size:1.25rem;">120K</b><span style="font-size:11px;color:var(--muted);">Instagram</span></div><div style="border:1px solid var(--line);border-radius:12px;padding:10px 6px;"><b style="display:block;font-size:1.25rem;">10</b><span style="font-size:11px;color:var(--muted);">Reels 1M+</span></div><div style="border:1px solid var(--line);border-radius:12px;padding:10px 6px;"><b style="display:block;font-size:1.25rem;">5.37K</b><span style="font-size:11px;color:var(--muted);">YouTube</span></div></div><p>Our own channel, built from zero. 10 reels past a million views each and 5.37K YouTube subscribers. Every content system we recommend has been tested here first.</p>
                 <a class="btn" href="./case-studies">See @trichyads <span class="btn-arr-right">→</span></a>
             </article>
         </div>
@@ -384,7 +384,7 @@ include 'header.php';
 
                 <div class="slot rim s3">
                     <p id="s3Text"><b>Prefer to talk first?</b>Free audit on WhatsApp</p>
-                    <a class="wa" id="waBtn" href="https://wa.me/919952476974" target="_blank" rel="noopener">Free audit
+                    <a class="wa" id="waBtn" href="<?= htmlspecialchars($wa_href) ?>" target="_blank" rel="noopener">Free audit
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </a>
                 </div>

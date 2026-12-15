@@ -15,6 +15,27 @@ if ($request_path !== '/') {
     $request_path = rtrim($request_path, '/');
 }
 $route = trim($request_path, '/');
+
+// Page-aware WhatsApp message so replies start with context (no server-side storage needed).
+$wa_map = [
+    'home'              => "Hi PS Digitise, I'd like a free 48-hour growth audit for my website.",
+    'seo'               => "Hi PS Digitise, I'd like a free SEO audit for my website.",
+    'local-seo'         => "Hi PS Digitise, I'd like help with local SEO and Google Maps.",
+    'geo'               => "Hi PS Digitise, I'd like to know how to get cited in AI search (GEO).",
+    'google-ads'        => "Hi PS Digitise, I'd like help with Google Ads at 0% markup.",
+    'meta-ads'          => "Hi PS Digitise, I'd like help with Meta Ads.",
+    'brand-identity'    => "Hi PS Digitise, I'd like help with brand identity or UI/UX design.",
+    'web-design'        => "Hi PS Digitise, I'd like help with a conversion-focused website.",
+    'content-creation'  => "Hi PS Digitise, I'd like help with content and video production.",
+    'social-media'      => "Hi PS Digitise, I'd like help with social media and short-form video.",
+    '0-percent-markup'  => "Hi PS Digitise, I have a question about your 0% ad markup promise.",
+    'case-studies'      => "Hi PS Digitise, I'd like to see relevant work for my industry.",
+    'services'          => "Hi PS Digitise, I'd like a free 48-hour growth audit for my website.",
+    'about'             => "Hi PS Digitise, I'd like to talk about my growth plan.",
+    'contact'           => "Hi PS Digitise, I'd like a free 48-hour growth audit for my website.",
+];
+$wa_text = $wa_map[$route] ?? "Hi PS Digitise, I'd like a free 48-hour growth audit for my website.";
+$wa_href = 'https://wa.me/919952476974?text=' . rawurlencode($wa_text);
 if ($route === '' || $route === 'index') {
     $route = 'home';
     $request_path = '/';
@@ -173,6 +194,13 @@ $entity_schema = [
         'closes'    => '19:00',
     ],
     'priceRange' => '₹₹',
+    'aggregateRating' => [
+        '@type'       => 'AggregateRating',
+        'ratingValue' => '4.9',
+        'bestRating'  => '5',
+        'worstRating' => '1',
+        'reviewCount' => '51',
+    ],
     'sameAs'     => [
         'https://www.instagram.com/trichyads/',
         'https://www.youtube.com/@trichyads',
@@ -282,89 +310,17 @@ $schema_graph = [
     <!-- Fonts (Instrument Serif + Manrope + DM Mono) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500;700&display=swap">
+    <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500;700&display=swap"
-        rel="stylesheet">
+        media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500;700&display=swap"></noscript>
 
     <link rel="stylesheet" href="./assets/css/app.css?v=<?= filemtime(__DIR__ . '/assets/css/app.css') ?>">
 
-    <?php if (GTM_ID): ?>
-        <!-- Google Tag Manager -->
-        <script>
-            (function(w, d, s, l, i) {
-                w[l] = w[l] || [];
-                w[l].push({
-                    'gtm.start': new Date().getTime(),
-                    event: 'gtm.js'
-                });
-                var f = d.getElementsByTagName(s)[0],
-                    j = d.createElement(s),
-                    dl = l != 'dataLayer' ? '&l=' + l : '';
-                j.async = true;
-                j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-                f.parentNode.insertBefore(j, f);
-            })(window, document, 'script', 'dataLayer', '<?= htmlspecialchars(GTM_ID) ?>');
-        </script>
-    <?php elseif (GA4_ID): ?>
-        <!-- Google Analytics 4 (direct, no GTM) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=<?= htmlspecialchars(GA4_ID) ?>"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-
-            function gtag() {
-                dataLayer.push(arguments);
-            }
-            gtag('js', new Date());
-            gtag('config', '<?= htmlspecialchars(GA4_ID) ?>', {
-                anonymize_ip: true
-            });
-            <?php if (GADS_ID): ?>gtag('config', '<?= htmlspecialchars(GADS_ID) ?>');
-            <?php endif; ?>
-        </script>
-    <?php endif; ?>
-
-    <?php if (META_PIXEL_ID): ?>
-        <!-- Meta Pixel -->
-        <script>
-            ! function(f, b, e, v, n, t, s) {
-                if (f.fbq) return;
-                n = f.fbq = function() {
-                    n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-                };
-                if (!f._fbq) f._fbq = n;
-                n.push = n;
-                n.loaded = !0;
-                n.version = '2.0';
-                n.queue = [];
-                t = b.createElement(e);
-                t.async = !0;
-                t.src = v;
-                s = b.getElementsByTagName(e)[0];
-                s.parentNode.insertBefore(t, s)
-            }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '<?= htmlspecialchars(META_PIXEL_ID) ?>');
-            fbq('track', 'PageView');
-        </script>
-        <noscript><img height="1" width="1" style="display:none"
-                src="https://www.facebook.com/tr?id=<?= htmlspecialchars(META_PIXEL_ID) ?>&ev=PageView&noscript=1"
-                alt=""></noscript>
-    <?php endif; ?>
-
-    <?php if (CLARITY_ID): ?>
-        <!-- Microsoft Clarity -->
-        <script>
-            (function(c, l, a, r, i, t, y) {
-                c[a] = c[a] || function() {
-                    (c[a].q = c[a].q || []).push(arguments)
-                };
-                t = l.createElement(r);
-                t.async = 1;
-                t.src = "https://www.clarity.ms/tag/" + i;
-                y = l.getElementsByTagName(r)[0];
-                y.parentNode.insertBefore(t, y)
-            })(window, document, "clarity", "script", "<?= htmlspecialchars(CLARITY_ID) ?>");
-        </script>
-    <?php endif; ?>
+    <!-- Tracking IDs are hardcoded below on purpose, so they show up in view-source. -->
 
 
 
@@ -394,12 +350,6 @@ $schema_graph = [
 </head>
 
 <body class="<?= htmlspecialchars($body_class) ?>">
-    <?php if (GTM_ID): ?>
-        <!-- Google Tag Manager (noscript) -->
-        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=<?= htmlspecialchars(GTM_ID) ?>" height="0"
-                width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
-    <?php endif; ?>
-
     <div class="aura" aria-hidden="true"></div>
 
     <header class="nav" id="nav">
@@ -635,7 +585,7 @@ $schema_graph = [
 
         <div class="mob-drawer-contact">
             <a href="tel:+919952476974">Call us</a>
-            <a href="https://wa.me/919952476974" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="<?= htmlspecialchars($wa_href) ?>" target="_blank" rel="noopener">WhatsApp</a>
         </div>
 
         <a href="./contact" class="mob-cta">

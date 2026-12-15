@@ -1,0 +1,36 @@
+# PS Digitise – nginx security rules (example)
+# Paste inside the `server { ... }` block for dm.psdigitise.com.
+# These only block direct HTTP requests; PHP includes/require calls still work.
+# Test with: nginx -t   then reload.
+
+# 1) Private folder (moved diagnostics + logs live here)
+location ~ ^/_private/ {
+    deny all;
+    return 404;
+}
+
+# 2) Direct access to diagnostics
+location ~* ^/(db_check|mailtest|db_config|mail_config)\.php$ {
+    deny all;
+    return 404;
+}
+
+# 3) Logs, SQL dumps, env and backup files
+location ~* ^/.*\.(log|sql|ini|env|bak|zip|rar|tar|gz)$ {
+    deny all;
+    return 404;
+}
+
+# 4) Never allow config.php to be downloaded directly
+location = /config.php {
+    deny all;
+    return 404;
+}
+
+# 5) Sitemap rewrite (equivalent of the .htaccess rule)
+location = /sitemap.xml {
+    rewrite ^ /sitemap.php last;
+}
+
+# NOTE: keep your existing `location ~ \.php$ { ... }` block untouched.
+# Method enforcement for process_lead.php is already done inside PHP.

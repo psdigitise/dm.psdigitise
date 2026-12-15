@@ -16,7 +16,7 @@ register_shutdown_function(function () {
     $e = error_get_last();
     if ($e && in_array($e['type'], [E_ERROR, E_PARSE, E_CORE_ERROR, E_COMPILE_ERROR], true)) {
         if (!headers_sent()) { header('Content-Type: application/json; charset=utf-8'); }
-        @file_put_contents(__DIR__ . '/seo_error.log', '[' . date('c') . '] FATAL ' . $e['message'] . ' @' . basename($e['file']) . ':' . $e['line'] . "\n", FILE_APPEND);
+        @file_put_contents(__DIR__ . '/_private/seo_error.log', '[' . date('c') . '] FATAL ' . $e['message'] . ' @' . basename($e['file']) . ':' . $e['line'] . "\n", FILE_APPEND);
         echo json_encode(['ok' => false, 'message' => 'We could not automatically crawl this domain.', 'reason' => ['fatal: ' . substr($e['message'], 0, 140)]]);
     }
 });
@@ -82,7 +82,7 @@ $GLOBALS['seo_reasons'] = [];
 function seo_log(string $m): void {
     $GLOBALS['seo_reasons'][] = substr($m, 0, 160);
     error_log('SEO check: ' . $m);
-    @file_put_contents(__DIR__ . '/seo_error.log', '[' . date('c') . '] ' . $m . "\n", FILE_APPEND | LOCK_EX);
+    @file_put_contents(__DIR__ . '/_private/seo_error.log', '[' . date('c') . '] ' . $m . "\n", FILE_APPEND | LOCK_EX);
 }
 if (!function_exists('curl_init')) { seo_log('PHP curl extension is NOT enabled on this server'); }
 

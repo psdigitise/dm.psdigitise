@@ -99,7 +99,6 @@ include 'header.php';
         <p style="color:var(--muted); font-size:0.95rem; line-height:1.7;">Increase budget only after the cost per qualified lead is stable. Cut weak creative and double down on the angles that produce sales conversations.</p>
       </div>
     </div>
-    <p style="text-align:center; color:var(--muted); font-size:0.9rem; margin-top:22px;">Meta Ads is bundled with Google Ads in Growth (₹50,000/mo) and Full Engine (₹75,000/mo). Standalone scope is quoted separately.</p>
   </div>
 </section>
 
@@ -130,6 +129,14 @@ include 'header.php';
         <a href="./0-percent-markup" class="btn" style="border-radius:99px; padding:16px 28px;">See the 0% Promise</a>
       </div>
     </div>
+  </div>
+</section>
+
+
+<!-- Related links (internal linking) -->
+<section class="section" aria-label="Related pages" style="padding-top:0;padding-bottom:24px">
+  <div class="wrap">
+    <p style="font-size:0.95rem;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;">Related: <a href="./google-ads">Google Ads</a> &middot; <a href="./content-creation">Content Creation</a> &middot; <a href="./0-percent-markup">0% Markup pricing</a></p>
   </div>
 </section>
 

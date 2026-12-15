@@ -213,4 +213,12 @@ include 'header.php';
   </div>
 </section>
 
+
+<!-- Related links (internal linking) -->
+<section class="section" aria-label="Related pages" style="padding-top:0;padding-bottom:24px">
+  <div class="wrap">
+    <p style="font-size:0.95rem;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;">Related: <a href="./meta-ads">Meta Ads</a> &middot; <a href="./0-percent-markup">0% Markup pricing</a> &middot; <a href="./seo">Technical SEO</a></p>
+  </div>
+</section>
+
 <?php include 'footer.php'; ?>

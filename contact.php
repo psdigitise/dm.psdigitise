@@ -33,7 +33,7 @@ include 'header.php';
         </div>
 
         <div style="margin-top:10px;">
-          <a class="wa" href="https://wa.me/919952476974" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:99px; background:#25D366; color:#040405; font-weight:700; text-decoration:none;">
+          <a class="wa" href="<?= htmlspecialchars($wa_href) ?>" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:99px; background:#25D366; color:#040405; font-weight:700; text-decoration:none;">
             Chat on WhatsApp Growth Desk ↗
           </a>
         </div>
@@ -87,7 +87,7 @@ include 'header.php';
         <h4><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Inquiry Received!</h4>
         <p id="formOkMsg">Thank you! Your inquiry has been routed to our senior team. We will connect with you via WhatsApp and email.</p>
         <div class="ok-actions">
-          <a class="ok-wa" id="okWaBtn" href="https://wa.me/919952476974" target="_blank" rel="noopener">
+          <a class="ok-wa" id="okWaBtn" href="<?= htmlspecialchars($wa_href) ?>" target="_blank" rel="noopener">
             <span>Open WhatsApp Chat Directly</span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
