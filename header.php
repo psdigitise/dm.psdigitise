@@ -194,13 +194,6 @@ $entity_schema = [
         'closes'    => '19:00',
     ],
     'priceRange' => '₹₹',
-    'aggregateRating' => [
-        '@type'       => 'AggregateRating',
-        'ratingValue' => '4.9',
-        'bestRating'  => '5',
-        'worstRating' => '1',
-        'reviewCount' => '51',
-    ],
     'sameAs'     => [
         'https://www.instagram.com/trichyads/',
         'https://www.youtube.com/@trichyads',
@@ -230,10 +223,32 @@ $entity_schema = [
     ],
 ];
 
+$website_schema = [
+    '@type'      => 'WebSite',
+    '@id'        => $site_url . '/#website',
+    'url'        => $site_url . '/',
+    'name'       => 'PS Digitise Digital',
+    'publisher'  => ['@id' => $entity_id],
+    'inLanguage' => 'en-IN',
+];
+
+$webpage_schema = [
+    '@type'       => 'WebPage',
+    '@id'         => $canonical_url . '#webpage',
+    'url'         => $canonical_url,
+    'name'        => $page_title,
+    'description' => $page_meta,
+    'isPartOf'    => ['@id' => $site_url . '/#website'],
+    'about'       => ['@id' => $entity_id],
+    'inLanguage'  => 'en-IN',
+];
+
 $schema_graph = [
     '@context' => 'https://schema.org',
     '@graph'   => array_values(array_filter([
         $entity_schema,
+        $website_schema,
+        $webpage_schema,
         $breadcrumb_schema,
         $service_schema,
         $faq_schema,
@@ -241,7 +256,7 @@ $schema_graph = [
 ];
 ?>
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -260,12 +275,6 @@ $schema_graph = [
 
     <script>
         (function() {
-            var t = 'dark';
-            try {
-                var stored = localStorage.getItem('psd-theme-v2');
-                if (stored) t = stored;
-            } catch (e) {}
-            document.documentElement.setAttribute('data-theme', t);
             document.documentElement.classList.add('js');
             // If theme.js fails to load, do not leave reveal sections hidden.
             window.setTimeout(function() {
@@ -324,28 +333,34 @@ $schema_graph = [
 
 
 
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KFVG5Z4C"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
+        function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-    </script>
 
-
-    <script type="text/javascript">
-        (function(c, l, a, r, i, t, y) {
-            c[a] = c[a] || function() {
-                (c[a].q = c[a].q || []).push(arguments)
-            };
-            t = l.createElement(r);
-            t.async = 1;
-            t.src = "https://www.clarity.ms/tag/" + i;
-            y = l.getElementsByTagName(r)[0];
-            y.parentNode.insertBefore(t, y);
-        })(window, document, "clarity", "script", "zgi8yqdcct");
+        // Load GTM + Clarity after first interaction, or 4s after window load.
+        (function() {
+            var done = false;
+            function load() {
+                if (done) return;
+                done = true;
+                var g = document.createElement('script');
+                g.async = true;
+                g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KFVG5Z4C';
+                document.head.appendChild(g);
+                (function(c, l, a, r, i, t, y) {
+                    c[a] = c[a] || function() { (c[a].q = c[a].q || []).push(arguments); };
+                    t = l.createElement(r); t.async = 1;
+                    t.src = "https://www.clarity.ms/tag/" + i;
+                    y = l.getElementsByTagName(r)[0];
+                    y.parentNode.insertBefore(t, y);
+                })(window, document, "clarity", "script", "zgi8yqdcct");
+            }
+            ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function(e) {
+                window.addEventListener(e, load, { once: true, passive: true });
+            });
+            window.addEventListener('load', function() { setTimeout(load, 4000); });
+        })();
     </script>
 </head>
 
@@ -354,7 +369,7 @@ $schema_graph = [
 
     <header class="nav" id="nav">
         <a class="brand" href="./" aria-label="PS Digitise Digital home">
-            <img class="brand-logo-img" src="./assets/images/psdlogo.png" alt="" width="28" height="28" loading="eager"
+            <img class="brand-logo-img" src="./assets/images/psdlogo.webp" alt="" width="118" height="26" loading="eager"
                 decoding="async">
             <span><small>DIGITAL</small></span>
         </a>
@@ -518,17 +533,6 @@ $schema_graph = [
 
         <div class="nav-actions">
             <a class="nav-cta" href="./contact">Free audit</a>
-            <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to light theme"
-                aria-pressed="false">
-                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="12" cy="12" r="4.2" />
-                    <path
-                        d="M12 2.5v2.3M12 19.2v2.3M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.3M19.2 12h2.3M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" />
-                </svg>
-                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z" />
-                </svg>
-            </button>
             <button id="menuBtn" class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false"
                 aria-controls="mobDrawer">
                 <span aria-hidden="true"></span>

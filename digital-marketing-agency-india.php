@@ -1,4 +1,7 @@
 <?php
+// Start the session only on pages with a form so public pages stay cacheable.
+require_once __DIR__ . '/security.php';
+csrf_token();
 $page_title = "Digital Marketing Agency India | SEO, Google Ads & GEO | PS Digitise";
 $page_meta  = "PS Digitise is a Google-certified digital marketing agency in India. SEO rankings in 30–60 days, 0% markup Google Ads, and GEO — so your brand gets cited on ChatGPT,Claude, Perplexity & Gemini.";
 $body_class = "dma-page";

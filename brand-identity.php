@@ -1,4 +1,7 @@
 <?php
+// Start the session only on pages with a form so public pages stay cacheable.
+require_once __DIR__ . '/security.php';
+csrf_token();
 $page_title = "UI/UX Design & Brand Identity Services | PS Digitise Digital";
 $page_meta = "UI/UX redesign for existing products plus logo, poster, social creative and brand guidelines. First concepts in 5 days. From ₹15,000.";
 $canonical_url = "https://dm.psdigitise.com/brand-identity";

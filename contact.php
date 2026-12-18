@@ -1,4 +1,7 @@
 <?php
+// Start the session only on pages with a form so public pages stay cacheable.
+require_once __DIR__ . '/security.php';
+csrf_token();
 $page_title = "Contact PS Digitise Digital | Free Growth Audit";
 $page_meta = "Tell us your goal and get a free growth audit within 48 hours. SEO, Google Ads, social media or a full growth plan — no pressure, no jargon.";
 $canonical_url = "https://dm.psdigitise.com/contact";

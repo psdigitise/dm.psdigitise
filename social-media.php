@@ -1,4 +1,7 @@
 <?php
+// Start the session only on pages with a form so public pages stay cacheable.
+require_once __DIR__ . '/security.php';
+csrf_token();
 $page_title = "Social Media Marketing Agency India | PS Digitise Digital";
 $page_meta = "We grew @trichyads to 120K Instagram followers before selling social media. Short-form video, content and community management for growing brands.";
 $canonical_url = "https://dm.psdigitise.com/social-media";

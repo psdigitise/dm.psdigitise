@@ -32,5 +32,12 @@ location = /sitemap.xml {
     rewrite ^ /sitemap.php last;
 }
 
+# 6) Content Security Policy
+# Production nginx holds the real live CSP; update it there, then reload nginx.
+# This mirrors the live policy plus the two Lighthouse-reported fixes
+# (stats.g.doubleclick.net + www.google.co.in). Proxy origins are still needed
+# by the client-side SEO checker in assets/js/theme.js until it moves server-side.
+add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://www.googleapis.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.facebook.com https://www.googletagmanager.com https://*.clarity.ms https://psdigitise.com https://*.bing.com https://www.google.co.in; connect-src 'self' https://www.google.com https://www.google-analytics.com https://analytics.google.com https://www.facebook.com https://*.clarity.ms https://www.googleapis.com https://api.allorigins.win https://corsproxy.io https://api.codetabs.com https://*.bing.com https://stats.g.doubleclick.net; frame-src https://www.googletagmanager.com https://www.google.com; object-src 'none'; base-uri 'self';" always;
+
 # NOTE: keep your existing `location ~ \.php$ { ... }` block untouched.
 # Method enforcement for process_lead.php is already done inside PHP.

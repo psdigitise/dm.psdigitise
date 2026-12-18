@@ -1,0 +1,6 @@
+# Local credentials: keep copies on the server, never commit them.
+mail_config.php
+db_config.php
+
+# Runtime logs
+*.log

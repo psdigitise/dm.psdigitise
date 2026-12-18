@@ -8,9 +8,9 @@
                 <div>
                     <a class="brand" href="./" aria-label="PS Digitise Digital home">
                         <img class="brand-logo-img"
-                             src="./assets/images/psdlogo.png"
+                             src="./assets/images/psdlogo.webp"
                              alt=""
-                             width="28" height="28"
+                             width="118" height="26"
                              loading="eager" decoding="async">
                         <span><small>DIGITAL</small></span>
                     </a>

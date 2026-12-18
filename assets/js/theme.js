@@ -179,32 +179,6 @@
     });
   })();
 
-  /* ---------- Theme toggle engine ---------- */
-  var root = document.documentElement;
-  var themeBtn = $('#themeToggle'), metaTheme = $('meta[name="theme-color"]');
-  function applyTheme(t, save) {
-    root.setAttribute('data-theme', t);
-    if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#040405' : '#f5f3ee');
-    if (themeBtn) {
-      themeBtn.setAttribute('aria-pressed', String(t === 'light'));
-      themeBtn.setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
-    }
-    if (save) {
-      try { localStorage.setItem('psd-theme-v2', t); } catch {}
-    }
-  }
-  applyTheme(root.getAttribute('data-theme') || 'dark', false);
-  if (themeBtn) {
-    themeBtn.addEventListener('click', function() {
-      root.classList.add('theme-anim');
-      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      applyTheme(next, true);
-      setTimeout(function() {
-        root.classList.remove('theme-anim');
-      }, 500);
-    });
-  }
-
   /* ---------- WhatsApp & Lead Configuration ---------- */
   var WA_NUMBER = '919952476974';
 

@@ -87,7 +87,3 @@ function recaptcha_verify(?string $token, string $ip = ''): bool {
         && (($j['action'] ?? 'lead') === 'lead')
         && ((float)($j['score'] ?? 0)) >= 0.5;
 }
-
-// Start the session (and issue the CSRF token) as soon as this file loads, i.e. BEFORE any
-// HTML is sent, so the session cookie header can actually be set.
-if (PHP_SAPI !== 'cli') { csrf_token(); }
