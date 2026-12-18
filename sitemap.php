@@ -26,7 +26,7 @@ $pages = [
     ['path' => '/case-studies',       'file' => 'case-studies.php',       'priority' => '0.8', 'freq' => 'monthly'],
     ['path' => '/about',              'file' => 'about.php',              'priority' => '0.8', 'freq' => 'monthly'],
     ['path' => '/contact',            'file' => 'contact.php',            'priority' => '0.8', 'freq' => 'monthly'],
-    ['path' => '/digital-marketing-agency-india', 'file' => 'digital-marketing-agency-india.php', 'priority' => '0.8', 'freq' => 'monthly'],
+    // /digital-marketing-agency-india is intentionally noindex (paid landing page) and excluded from the sitemap.
     ['path' => '/privacy',            'file' => 'privacy.php',            'priority' => '0.3', 'freq' => 'yearly'],
 ];
 
