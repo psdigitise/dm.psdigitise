@@ -2432,3 +2432,25 @@ footer{ padding-bottom: 110px !important; }
 .nav-cta{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:var(--cta-bg);color:var(--cta-fg);font:700 13px/1 'Manrope',sans-serif;text-decoration:none;white-space:nowrap;transition:filter .2s,transform .2s}
 .nav-cta:hover{filter:brightness(1.08);transform:translateY(-1px)}
 @media (max-width:1020px){.nav-cta{display:none}}
+
+/* ============ Mobile paint/layout performance (Lighthouse TBT) ============ */
+@media (max-width: 768px){
+  /* Fixed grain overlay with SVG turbulence + blend mode is expensive on mobile GPUs. */
+  body::before{ display:none !important; }
+
+  /* Decorative hero ambience: blur filters + infinite animations. */
+  .hero-bg{ display:none !important; }
+
+  /* Animated conic-gradient bloom/rim effects force continuous repaint. */
+  .rim.live::before,
+  .rim.live::after{ animation:none !important; }
+  .rim::after{ display:none !important; }
+
+  /* backdrop-filter blur is costly on mobile; use solid/opaque surfaces instead. */
+  *, *::before, *::after{
+    -webkit-backdrop-filter:none !important;
+    backdrop-filter:none !important;
+  }
+  .nav{ background:color-mix(in srgb,var(--bg) 94%,transparent); }
+  .mob-drawer{ background:var(--surface); }
+}
