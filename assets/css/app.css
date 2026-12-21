@@ -965,7 +965,7 @@ body::before{ /* film grain */
 .hero h1 [data-in]{animation:rise-h1 .6s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:0s}
 /* LCP: the H1 is the largest paint, so animate transform only */
 @keyframes rise-h1{from{transform:translateY(16px)}}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes rise{from{transform:translateY(24px)}}
 
 /* hero visual */
 .tilt{width:min(100%,440px);margin-inline:auto;transition:transform .3s ease-out}

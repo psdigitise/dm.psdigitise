@@ -153,7 +153,7 @@
     </script>
 
     <!-- Master Theme Engine & Interactive Animations -->
-    <script src="./assets/js/theme.js?v=<?= filemtime(__DIR__ . '/assets/js/theme.js') ?>" defer></script>
+    <script src="./assets/js/theme.min.js?v=<?= filemtime(__DIR__ . '/assets/js/theme.min.js') ?>" defer></script>
 
     <!-- Contact form: validation + submit (only runs on pages that have #auditForm) -->
     <script>

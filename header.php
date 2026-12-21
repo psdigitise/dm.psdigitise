@@ -327,7 +327,7 @@ $schema_graph = [
     <noscript><link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500;700&display=swap"></noscript>
 
-    <link rel="stylesheet" href="./assets/css/app.css?v=<?= filemtime(__DIR__ . '/assets/css/app.css') ?>">
+    <link rel="stylesheet" href="./assets/css/app.min.css?v=<?= filemtime(__DIR__ . '/assets/css/app.min.css') ?>">
 
     <!-- Tracking IDs are hardcoded below on purpose, so they show up in view-source. -->
 

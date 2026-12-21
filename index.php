@@ -46,7 +46,7 @@ include 'header.php';
             <span class="ln1" data-in style="--d:.25s">Joined up.</span>
             <span class="ln2" data-in style="--d:.45s">One <em class="serif grad">team.</em></span> -->
         </h1>
-        <p class="lede" data-in style="--d:.65s">Brand, website, SEO, local search, Google Ads, Meta Ads, content and social — joined up, not handed between vendors. Plus GEO so your brand is cited by ChatGPT and Perplexity, not just ranked on Google. Direct billing. 0% ad spend markup.</p>
+        <p class="lede">Brand, website, SEO, local search, Google Ads, Meta Ads, content and social - joined up, not handed between vendors. Plus GEO so your brand is cited by ChatGPT and Perplexity, not just ranked on Google. Direct billing. 0% ad spend markup.</p>
         <div class="cta-row" data-in style="--d:.85s">
             <a class="cta rim noglow live" id="heroCta" href="./contact" data-goal="growth">Get your free growth audit
                 <span class="arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
